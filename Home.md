@@ -4,19 +4,19 @@ Welcome to the StarLib  wiki!
 ### Maven
 ```
 <repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
+    <id>stardev-releases</id>
+    <url>https://repo.stardevllc.com/releases</url>
 </repository>
 ```
 ### Gradle
 ```
-maven { url 'https://jitpack.io' }
+maven { url 'https://repo.stardevllc.com/releases' }
 ```
 ## Dependency
 ### Maven
 ```
 <dependency>
-    <groupId>com.github.StarDevelopmentLLC</groupId>
+    <groupId>com.stardevllc</groupId>
     <artifactId>StarLib</artifactId>
     <version>{VERSION}</version>
     <scope>provided</scope>
@@ -24,5 +24,5 @@ maven { url 'https://jitpack.io' }
 ```
 ### Gradle
 ```
-compileOnly 'com.github.StarDevelopmentLLC:StarLib:{VERSION}'
+compileOnly 'com.stardevllc:StarLib:{VERSION}'
 ```
