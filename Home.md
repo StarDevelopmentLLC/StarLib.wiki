@@ -1,5 +1,5 @@
 Welcome to the StarLib  wiki!  
-If there is not a wiki page for a utility or class, please see the [JavaDocs](https://repo.stardevllc.com/javadoc/releases/com/stardevllc/StarLib/0.14.0) for usage
+If there is not a wiki page for a utility or class, please see the [JavaDocs](https://repo.stardevllc.com/javadoc/releases/com/stardevllc/StarLib/0.15.0) for usage
 
 # Installation
 ## Repository
